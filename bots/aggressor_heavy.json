@@ -1,0 +1,126 @@
+{
+  "botspec": 1,
+  "name": "aggressor_heavy",
+  "moves": [
+    {
+      "kind": "attack",
+      "name": "jab",
+      "startup": 3,
+      "active": 1,
+      "recovery": 4,
+      "stamina_cost": 10,
+      "range": 180,
+      "damage": 5,
+      "crit_damage": 10,
+      "hitstun": 6,
+      "blockstun": 3,
+      "chip": 1,
+      "guard_damage": 8,
+      "riposte": {
+        "name": "riposte",
+        "startup": 4,
+        "active": 2,
+        "recovery": 10,
+        "stamina_cost": 15,
+        "range": 200,
+        "damage": 6,
+        "crit_damage": 25,
+        "hitstun": 20,
+        "blockstun": 6,
+        "chip": 2,
+        "guard_damage": 15
+      }
+    },
+    {
+      "kind": "attack",
+      "name": "heavy",
+      "startup": 8,
+      "active": 2,
+      "recovery": 12,
+      "stamina_cost": 25,
+      "range": 250,
+      "damage": 12,
+      "crit_damage": 24,
+      "hitstun": 15,
+      "blockstun": 8,
+      "chip": 3,
+      "guard_damage": 30,
+      "riposte": {
+        "name": "riposte",
+        "startup": 4,
+        "active": 2,
+        "recovery": 10,
+        "stamina_cost": 15,
+        "range": 200,
+        "damage": 6,
+        "crit_damage": 25,
+        "hitstun": 20,
+        "blockstun": 6,
+        "chip": 2,
+        "guard_damage": 15
+      },
+      "feint_until": 6,
+      "armor": true,
+      "knockback": 375
+    },
+    {
+      "kind": "shield_strike",
+      "name": "shield_strike",
+      "startup": 3,
+      "active": 2,
+      "recovery": 12,
+      "stamina_cost": 30,
+      "range": 150,
+      "damage": 4,
+      "crit_damage": 8,
+      "hitstun": 8,
+      "blockstun": 6,
+      "chip": 0,
+      "guard_damage": 30,
+      "knockback": 375,
+      "guard_stun": 4
+    },
+    {
+      "kind": "roll",
+      "name": "roll_forward",
+      "startup": 4,
+      "active": 2,
+      "recovery": 3,
+      "stamina_cost": 40,
+      "direction": 1,
+      "distance": 300
+    },
+    {
+      "kind": "roll",
+      "name": "roll_back",
+      "startup": 4,
+      "active": 2,
+      "recovery": 3,
+      "stamina_cost": 40,
+      "direction": -1,
+      "distance": 250
+    }
+  ],
+  "shield": {
+    "name": "heavy",
+    "absorb": 250
+  },
+  "policy": {
+    "react_delay": 6,
+    "preferred_gap": 150,
+    "p_approach": 900,
+    "p_attack": 250,
+    "attack_weights": {
+      "jab": 2,
+      "heavy": 3
+    },
+    "p_feint": 300,
+    "p_block": 100,
+    "p_parry": 400,
+    "p_whiff_punish": 300,
+    "p_riposte": 500,
+    "p_punish_exhausted": 800,
+    "p_dodge": 150,
+    "p_backstab": 800
+  }
+}

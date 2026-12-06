@@ -1,0 +1,116 @@
+{
+  "botspec": 1,
+  "name": "brawler",
+  "moves": [
+    {
+      "kind": "attack",
+      "name": "jab",
+      "startup": 3,
+      "active": 1,
+      "recovery": 4,
+      "stamina_cost": 10,
+      "range": 180,
+      "damage": 5,
+      "crit_damage": 10,
+      "hitstun": 6,
+      "blockstun": 3,
+      "chip": 1,
+      "guard_damage": 8,
+      "riposte": {
+        "name": "riposte",
+        "startup": 4,
+        "active": 2,
+        "recovery": 10,
+        "stamina_cost": 15,
+        "range": 200,
+        "damage": 6,
+        "crit_damage": 25,
+        "hitstun": 20,
+        "blockstun": 6,
+        "chip": 2,
+        "guard_damage": 15
+      }
+    },
+    {
+      "kind": "attack",
+      "name": "heavy",
+      "startup": 8,
+      "active": 2,
+      "recovery": 12,
+      "stamina_cost": 25,
+      "range": 250,
+      "damage": 12,
+      "crit_damage": 24,
+      "hitstun": 15,
+      "blockstun": 8,
+      "chip": 3,
+      "guard_damage": 30,
+      "riposte": {
+        "name": "riposte",
+        "startup": 4,
+        "active": 2,
+        "recovery": 10,
+        "stamina_cost": 15,
+        "range": 200,
+        "damage": 6,
+        "crit_damage": 25,
+        "hitstun": 20,
+        "blockstun": 6,
+        "chip": 2,
+        "guard_damage": 15
+      },
+      "feint_until": 6,
+      "knockback": 375,
+      "armor": true
+    },
+    {
+      "kind": "parry",
+      "name": "parry",
+      "startup": 2,
+      "active": 3,
+      "recovery": 14,
+      "stamina_cost": 15,
+      "parry_stun": 20
+    },
+    {
+      "kind": "roll",
+      "name": "roll_forward",
+      "startup": 4,
+      "active": 2,
+      "recovery": 3,
+      "stamina_cost": 40,
+      "direction": 1,
+      "distance": 300
+    },
+    {
+      "kind": "roll",
+      "name": "roll_back",
+      "startup": 4,
+      "active": 2,
+      "recovery": 3,
+      "stamina_cost": 40,
+      "direction": -1,
+      "distance": 250
+    }
+  ],
+  "policy": {
+    "react_delay": 4,
+    "preferred_gap": 200,
+    "p_approach": 600,
+    "p_attack": 120,
+    "attack_weights": {
+      "jab": 1,
+      "heavy": 1
+    },
+    "p_feint": 150,
+    "p_block": 300,
+    "p_parry": 300,
+    "p_whiff_punish": 600,
+    "p_riposte": 700,
+    "stamina_reserve": 20,
+    "p_wakeup_guard": 300,
+    "p_punish_exhausted": 800,
+    "p_dodge": 200,
+    "p_backstab": 800
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "bots": [
+    "bots/aggressor.json",
+    "bots/counterpuncher.json",
+    "bots/turtle.json",
+    "bots/aggressor_heavy.json"
+  ],
+  "name": "m2_7_light/mix_s2",
+  "steps": 6000000,
+  "algo": "maskable",
+  "reward": "damage",
+  "react_delay": "bot",
+  "shield": "light",
+  "seed": 2,
+  "envs": 8,
+  "decision_interval": 1,
+  "n_steps": 1024,
+  "batch_size": 256,
+  "gamma": 0.995,
+  "ent_coef": 0.01,
+  "lr": 0.0003,
+  "eval_every": 100000,
+  "eval_episodes": 40,
+  "commit": "f1cb76c"
+}

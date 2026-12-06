@@ -1,0 +1,1 @@
+"""duelab: 1D side-view duel for RL agents vs RDDL-defined bots."""

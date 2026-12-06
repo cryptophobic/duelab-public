@@ -1,0 +1,1 @@
+"""Bots: a JSON BotSpec (moveset frame data + policy parameters) and its runtime."""

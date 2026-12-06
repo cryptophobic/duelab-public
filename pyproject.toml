@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duelab"
+version = "0.0.1"
+description = "1D side-view duel for training RL agents against bots defined as data (JSON)"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=9"]
+viewer = ["pygame-ce>=2.5"]
+ml = ["gymnasium>=1.4", "stable-baselines3>=2.9", "sb3-contrib>=2.9", "torch>=2.14", "numpy>=2.5"]
+
+[tool.setuptools.packages.find]
+include = ["duelab*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
